@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:43:16+00:00",
+  "generated_at": "2026-12-28T14:04:24+00:00",
   "findings": [
     {
       "kind": "same_tier_gap",
@@ -118,9 +118,9 @@
     },
     {
       "kind": "momentum",
-      "headline": "Bath & Body Works is generating 16.9× the median brand's coverage",
-      "detail": "406 headlines against a median of 24 across the 92 brands with any coverage. Volume is not sentiment — but a brand this loud is either launching, being acquired, or in trouble.",
-      "metric": "406",
+      "headline": "Bath & Body Works is generating 17.0× the median brand's coverage",
+      "detail": "407 headlines against a median of 24 across the 92 brands with any coverage. Volume is not sentiment — but a brand this loud is either launching, being acquired, or in trouble.",
+      "metric": "407",
       "magnitude": 65.0,
       "refs": [
         "bath-body-works"
@@ -130,6 +130,21 @@
         "brand": "bath-body-works"
       },
       "rank": 8
+    },
+    {
+      "kind": "accelerating",
+      "headline": "NEST New York has taken 6.07× more share of category coverage in the last 30 days",
+      "detail": "2.7% of all headlines in the last 30 days, against 0.3% in the 30 before (11 vs 2 articles). Measured as share, not raw count, because the collector returns denser recent coverage — raw counts would rise for everyone. 6 brands are gaining share on this measure. Volume is not sentiment.",
+      "metric": "6.07×",
+      "magnitude": 65.0,
+      "refs": [
+        "nest-new-york"
+      ],
+      "tab": "news",
+      "focus": {
+        "brand": "nest-new-york"
+      },
+      "rank": 9
     },
     {
       "kind": "pack_illusion",
@@ -146,7 +161,7 @@
         "cat": "incense",
         "view": "asis"
       },
-      "rank": 9
+      "rank": 10
     },
     {
       "kind": "pack_illusion",
@@ -162,21 +177,6 @@
       "focus": {
         "cat": "candles",
         "view": "asis"
-      },
-      "rank": 10
-    },
-    {
-      "kind": "accelerating",
-      "headline": "NEST New York has taken 4.17× more share of category coverage in the last 30 days",
-      "detail": "2.5% of all headlines in the last 30 days, against 0.5% in the 30 before (11 vs 3 articles). Measured as share, not raw count, because the collector returns denser recent coverage — raw counts would rise for everyone. 6 brands are gaining share on this measure. Volume is not sentiment.",
-      "metric": "4.17×",
-      "magnitude": 60.85,
-      "refs": [
-        "nest-new-york"
-      ],
-      "tab": "news",
-      "focus": {
-        "brand": "nest-new-york"
       },
       "rank": 11
     },
@@ -198,9 +198,9 @@
     {
       "kind": "initiative",
       "headline": "Retail expansion accounts for 26% of everything the category is talking about",
-      "detail": "1031 of 4014 tagged headlines. The quietest front is awards & press at 127 — a theme nobody has claimed is either irrelevant or unoccupied.",
+      "detail": "1037 of 4028 tagged headlines. The quietest front is awards & press at 127 — a theme nobody has claimed is either irrelevant or unoccupied.",
       "metric": "26%",
-      "magnitude": 35.2740408570005,
+      "magnitude": 35.29791459781529,
       "refs": [],
       "tab": "pr",
       "focus": {
@@ -267,7 +267,7 @@
       "index": 203,
       "skus": 12,
       "uae": "boutique",
-      "news": 128,
+      "news": 129,
       "ownership": "independent",
       "challenger": false
     },
@@ -280,7 +280,7 @@
       "index": 142,
       "skus": 7,
       "uae": "boutique",
-      "news": 120,
+      "news": 121,
       "ownership": "corporate",
       "challenger": false
     },
@@ -293,7 +293,7 @@
       "index": 238,
       "skus": 7,
       "uae": "boutique",
-      "news": 102,
+      "news": 103,
       "ownership": "corporate",
       "challenger": false
     },
@@ -306,7 +306,7 @@
       "index": 93,
       "skus": 11,
       "uae": "boutique",
-      "news": 98,
+      "news": 99,
       "ownership": "corporate",
       "challenger": false
     },
@@ -397,7 +397,7 @@
       "index": 159,
       "skus": 5,
       "uae": "boutique",
-      "news": 221,
+      "news": 223,
       "ownership": "corporate",
       "challenger": false
     },
@@ -566,7 +566,7 @@
       "index": 25,
       "skus": 3,
       "uae": "boutique",
-      "news": 406,
+      "news": 407,
       "ownership": "corporate",
       "challenger": false
     },
@@ -618,7 +618,7 @@
       "index": 90,
       "skus": 1,
       "uae": "ecom_only",
-      "news": 59,
+      "news": 60,
       "ownership": "independent",
       "challenger": true
     },
@@ -631,7 +631,7 @@
       "index": 46,
       "skus": 1,
       "uae": "ecom_only",
-      "news": 27,
+      "news": 28,
       "ownership": "independent",
       "challenger": true
     },
@@ -904,7 +904,7 @@
       "index": 62,
       "skus": 3,
       "uae": "ecom_only",
-      "news": 81,
+      "news": 82,
       "ownership": "independent",
       "challenger": true
     },
@@ -1307,7 +1307,7 @@
       "index": 75,
       "skus": 1,
       "uae": "retail",
-      "news": 117,
+      "news": 118,
       "ownership": "corporate",
       "challenger": false
     },
@@ -1327,6 +1327,18 @@
   ],
   "momentum": [
     {
+      "id": "nest-new-york",
+      "name": "NEST New York",
+      "tier": "premium",
+      "recent": 11,
+      "prior": 2,
+      "delta": 9,
+      "share_recent": 2.7,
+      "share_prior": 0.3,
+      "ratio": 6.07,
+      "basis": "gaining_share"
+    },
+    {
       "id": "machete",
       "name": "Machete",
       "tier": "premium",
@@ -1335,20 +1347,8 @@
       "delta": 3,
       "share_recent": 0.7,
       "share_prior": 0.0,
-      "ratio": 5.27,
+      "ratio": 5.7,
       "basis": "newly_covered"
-    },
-    {
-      "id": "nest-new-york",
-      "name": "NEST New York",
-      "tier": "premium",
-      "recent": 11,
-      "prior": 3,
-      "delta": 8,
-      "share_recent": 2.5,
-      "share_prior": 0.5,
-      "ratio": 4.17,
-      "basis": "gaining_share"
     },
     {
       "id": "la-bonne-brosse",
@@ -1357,21 +1357,9 @@
       "recent": 10,
       "prior": 4,
       "delta": 6,
-      "share_recent": 2.3,
+      "share_recent": 2.4,
       "share_prior": 0.6,
-      "ratio": 3.05,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "gisou",
-      "name": "Gisou",
-      "tier": "premium",
-      "recent": 13,
-      "prior": 6,
-      "delta": 7,
-      "share_recent": 3.0,
-      "share_prior": 1.0,
-      "ratio": 2.79,
+      "ratio": 3.33,
       "basis": "gaining_share"
     },
     {
@@ -1383,7 +1371,7 @@
       "delta": 2,
       "share_recent": 0.7,
       "share_prior": 0.2,
-      "ratio": 2.64,
+      "ratio": 2.85,
       "basis": "newly_covered"
     },
     {
@@ -1393,9 +1381,9 @@
       "recent": 10,
       "prior": 5,
       "delta": 5,
-      "share_recent": 2.3,
+      "share_recent": 2.4,
       "share_prior": 0.8,
-      "ratio": 2.54,
+      "ratio": 2.78,
       "basis": "gaining_share"
     },
     {
@@ -1405,9 +1393,9 @@
       "recent": 5,
       "prior": 3,
       "delta": 2,
-      "share_recent": 1.1,
+      "share_recent": 1.2,
       "share_prior": 0.5,
-      "ratio": 2.03,
+      "ratio": 2.21,
       "basis": "gaining_share"
     },
     {
@@ -1419,20 +1407,8 @@
       "delta": 1,
       "share_recent": 0.5,
       "share_prior": 0.2,
-      "ratio": 1.92,
+      "ratio": 2.07,
       "basis": "newly_covered"
-    },
-    {
-      "id": "diptyque",
-      "name": "Diptyque",
-      "tier": "luxury",
-      "recent": 22,
-      "prior": 17,
-      "delta": 5,
-      "share_recent": 5.0,
-      "share_prior": 2.7,
-      "ratio": 1.8,
-      "basis": "gaining_share"
     },
     {
       "id": "grown-alchemist",
@@ -1441,21 +1417,21 @@
       "recent": 8,
       "prior": 6,
       "delta": 2,
-      "share_recent": 1.8,
-      "share_prior": 1.0,
-      "ratio": 1.77,
+      "share_recent": 2.0,
+      "share_prior": 0.9,
+      "ratio": 1.93,
       "basis": "gaining_share"
     },
     {
-      "id": "summer-fridays",
-      "name": "Summer Fridays",
-      "tier": "premium",
-      "recent": 17,
-      "prior": 14,
-      "delta": 3,
-      "share_recent": 3.9,
-      "share_prior": 2.2,
-      "ratio": 1.68,
+      "id": "diptyque",
+      "name": "Diptyque",
+      "tier": "luxury",
+      "recent": 22,
+      "prior": 18,
+      "delta": 4,
+      "share_recent": 5.4,
+      "share_prior": 2.8,
+      "ratio": 1.87,
       "basis": "gaining_share"
     },
     {
@@ -1465,21 +1441,21 @@
       "recent": 7,
       "prior": 6,
       "delta": 1,
-      "share_recent": 1.6,
-      "share_prior": 1.0,
-      "ratio": 1.57,
+      "share_recent": 1.7,
+      "share_prior": 0.9,
+      "ratio": 1.71,
       "basis": "gaining_share"
     },
     {
-      "id": "k18",
-      "name": "K18",
+      "id": "gisou",
+      "name": "Gisou",
       "tier": "premium",
       "recent": 10,
       "prior": 9,
       "delta": 1,
-      "share_recent": 2.3,
+      "share_recent": 2.4,
       "share_prior": 1.4,
-      "ratio": 1.52,
+      "ratio": 1.67,
       "basis": "gaining_share"
     },
     {
@@ -1487,23 +1463,47 @@
       "name": "Crown Affair",
       "tier": "premium",
       "recent": 12,
-      "prior": 11,
-      "delta": 1,
-      "share_recent": 2.7,
-      "share_prior": 1.8,
+      "prior": 12,
+      "delta": 0,
+      "share_recent": 2.9,
+      "share_prior": 1.9,
+      "ratio": 1.52,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "k18",
+      "name": "K18",
+      "tier": "premium",
+      "recent": 9,
+      "prior": 9,
+      "delta": 0,
+      "share_recent": 2.2,
+      "share_prior": 1.4,
       "ratio": 1.51,
       "basis": "gaining_share"
     },
     {
-      "id": "davines",
-      "name": "Davines",
-      "tier": "premium",
-      "recent": 2,
-      "prior": 2,
+      "id": "amouage",
+      "name": "Amouage",
+      "tier": "luxury",
+      "recent": 8,
+      "prior": 8,
       "delta": 0,
-      "share_recent": 0.5,
-      "share_prior": 0.3,
-      "ratio": 1.28,
+      "share_recent": 2.0,
+      "share_prior": 1.2,
+      "ratio": 1.5,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "boy-smells",
+      "name": "Boy Smells",
+      "tier": "premium",
+      "recent": 5,
+      "prior": 5,
+      "delta": 0,
+      "share_recent": 1.2,
+      "share_prior": 0.8,
+      "ratio": 1.47,
       "basis": "gaining_share"
     },
     {
@@ -1515,19 +1515,7 @@
       "delta": 0,
       "share_recent": 0.5,
       "share_prior": 0.3,
-      "ratio": 1.28,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "fer-a-cheval",
-      "name": "Fer à Cheval",
-      "tier": "premium",
-      "recent": 2,
-      "prior": 2,
-      "delta": 0,
-      "share_recent": 0.5,
-      "share_prior": 0.3,
-      "ratio": 1.28,
+      "ratio": 1.38,
       "basis": "gaining_share"
     },
     {
@@ -1539,103 +1527,31 @@
       "delta": 0,
       "share_recent": 0.5,
       "share_prior": 0.3,
-      "ratio": 1.28,
+      "ratio": 1.38,
       "basis": "gaining_share"
     },
     {
-      "id": "amouage",
-      "name": "Amouage",
-      "tier": "luxury",
-      "recent": 8,
-      "prior": 9,
-      "delta": -1,
-      "share_recent": 1.8,
-      "share_prior": 1.4,
-      "ratio": 1.24,
+      "id": "summer-fridays",
+      "name": "Summer Fridays",
+      "tier": "premium",
+      "recent": 14,
+      "prior": 17,
+      "delta": -3,
+      "share_recent": 3.4,
+      "share_prior": 2.6,
+      "ratio": 1.27,
       "basis": "gaining_share"
     },
     {
       "id": "bath-body-works",
       "name": "Bath & Body Works",
       "tier": "mass",
-      "recent": 69,
-      "prior": 87,
-      "delta": -18,
-      "share_recent": 15.7,
-      "share_prior": 13.9,
-      "ratio": 1.13,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "santa-maria-novella",
-      "name": "Officina Profumo-Farmaceutica di Santa Maria Novella",
-      "tier": "luxury",
-      "recent": 8,
-      "prior": 10,
-      "delta": -2,
-      "share_recent": 1.8,
-      "share_prior": 1.6,
-      "ratio": 1.13,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "boy-smells",
-      "name": "Boy Smells",
-      "tier": "premium",
-      "recent": 4,
-      "prior": 5,
-      "delta": -1,
-      "share_recent": 0.9,
-      "share_prior": 0.8,
-      "ratio": 1.12,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "laneige",
-      "name": "LANEIGE",
-      "tier": "masstige",
-      "recent": 10,
-      "prior": 13,
-      "delta": -3,
-      "share_recent": 2.3,
-      "share_prior": 2.1,
-      "ratio": 1.09,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "tom-ford-beauty",
-      "name": "TOM FORD BEAUTY",
-      "tier": "luxury",
-      "recent": 17,
-      "prior": 23,
-      "delta": -6,
-      "share_recent": 3.9,
-      "share_prior": 3.7,
-      "ratio": 1.05,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "aesop",
-      "name": "Aesop",
-      "tier": "luxury",
-      "recent": 8,
-      "prior": 11,
-      "delta": -3,
-      "share_recent": 1.8,
-      "share_prior": 1.8,
-      "ratio": 1.03,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "la-mer",
-      "name": "La Mer",
-      "tier": "luxury",
-      "recent": 17,
-      "prior": 24,
-      "delta": -7,
-      "share_recent": 3.9,
-      "share_prior": 3.8,
-      "ratio": 1.01,
+      "recent": 63,
+      "prior": 90,
+      "delta": -27,
+      "share_recent": 15.4,
+      "share_prior": 14.0,
+      "ratio": 1.1,
       "basis": "gaining_share"
     },
     {
@@ -1645,9 +1561,9 @@
       "recent": 5,
       "prior": 7,
       "delta": -2,
-      "share_recent": 1.1,
+      "share_recent": 1.2,
       "share_prior": 1.1,
-      "ratio": 1.01,
+      "ratio": 1.1,
       "basis": "gaining_share"
     },
     {
@@ -1657,21 +1573,33 @@
       "recent": 11,
       "prior": 16,
       "delta": -5,
-      "share_recent": 2.5,
-      "share_prior": 2.6,
-      "ratio": 0.98,
+      "share_recent": 2.7,
+      "share_prior": 2.5,
+      "ratio": 1.07,
       "basis": "gaining_share"
     },
     {
-      "id": "maison-balzac",
-      "name": "Maison Balzac",
-      "tier": "premium",
-      "recent": 2,
-      "prior": 3,
-      "delta": -1,
-      "share_recent": 0.5,
-      "share_prior": 0.5,
-      "ratio": 0.96,
+      "id": "tom-ford-beauty",
+      "name": "TOM FORD BEAUTY",
+      "tier": "luxury",
+      "recent": 16,
+      "prior": 24,
+      "delta": -8,
+      "share_recent": 3.9,
+      "share_prior": 3.7,
+      "ratio": 1.04,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "tier": "luxury",
+      "recent": 8,
+      "prior": 12,
+      "delta": -4,
+      "share_recent": 2.0,
+      "share_prior": 1.9,
+      "ratio": 1.04,
       "basis": "gaining_share"
     },
     {
@@ -1683,19 +1611,55 @@
       "delta": -1,
       "share_recent": 0.5,
       "share_prior": 0.5,
-      "ratio": 0.96,
+      "ratio": 1.03,
       "basis": "gaining_share"
     },
     {
-      "id": "jo-malone",
-      "name": "Jo Malone London",
+      "id": "rituals",
+      "name": "Rituals Cosmetics",
+      "tier": "masstige",
+      "recent": 2,
+      "prior": 3,
+      "delta": -1,
+      "share_recent": 0.5,
+      "share_prior": 0.5,
+      "ratio": 1.03,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "santa-maria-novella",
+      "name": "Officina Profumo-Farmaceutica di Santa Maria Novella",
       "tier": "luxury",
-      "recent": 20,
-      "prior": 31,
-      "delta": -11,
-      "share_recent": 4.6,
-      "share_prior": 5.0,
-      "ratio": 0.92,
+      "recent": 7,
+      "prior": 11,
+      "delta": -4,
+      "share_recent": 1.7,
+      "share_prior": 1.7,
+      "ratio": 1.0,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "la-mer",
+      "name": "La Mer",
+      "tier": "luxury",
+      "recent": 15,
+      "prior": 25,
+      "delta": -10,
+      "share_recent": 3.7,
+      "share_prior": 3.9,
+      "ratio": 0.94,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "laneige",
+      "name": "LANEIGE",
+      "tier": "masstige",
+      "recent": 9,
+      "prior": 15,
+      "delta": -6,
+      "share_recent": 2.2,
+      "share_prior": 2.3,
+      "ratio": 0.94,
       "basis": "gaining_share"
     },
     {
@@ -1705,9 +1669,21 @@
       "recent": 4,
       "prior": 7,
       "delta": -3,
-      "share_recent": 0.9,
+      "share_recent": 1.0,
       "share_prior": 1.1,
-      "ratio": 0.84,
+      "ratio": 0.91,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "jo-malone",
+      "name": "Jo Malone London",
+      "tier": "luxury",
+      "recent": 19,
+      "prior": 34,
+      "delta": -15,
+      "share_recent": 4.6,
+      "share_prior": 5.3,
+      "ratio": 0.88,
       "basis": "gaining_share"
     },
     {
@@ -1719,7 +1695,7 @@
       "delta": -1,
       "share_recent": 0.2,
       "share_prior": 0.3,
-      "ratio": 0.81,
+      "ratio": 0.86,
       "basis": "gaining_share"
     },
     {
@@ -1731,19 +1707,19 @@
       "delta": -1,
       "share_recent": 0.2,
       "share_prior": 0.3,
-      "ratio": 0.81,
+      "ratio": 0.86,
       "basis": "gaining_share"
     },
     {
-      "id": "loccitane",
-      "name": "L'Occitane en Provence",
-      "tier": "premium",
-      "recent": 7,
-      "prior": 13,
-      "delta": -6,
-      "share_recent": 1.6,
-      "share_prior": 2.1,
-      "ratio": 0.78,
+      "id": "le-labo",
+      "name": "Le Labo",
+      "tier": "luxury",
+      "recent": 9,
+      "prior": 17,
+      "delta": -8,
+      "share_recent": 2.2,
+      "share_prior": 2.6,
+      "ratio": 0.84,
       "basis": "gaining_share"
     },
     {
@@ -1755,7 +1731,7 @@
       "delta": -2,
       "share_recent": 0.5,
       "share_prior": 0.6,
-      "ratio": 0.77,
+      "ratio": 0.83,
       "basis": "gaining_share"
     },
     {
@@ -1767,67 +1743,7 @@
       "delta": -2,
       "share_recent": 0.5,
       "share_prior": 0.6,
-      "ratio": 0.77,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "le-labo",
-      "name": "Le Labo",
-      "tier": "luxury",
-      "recent": 8,
-      "prior": 17,
-      "delta": -9,
-      "share_recent": 1.8,
-      "share_prior": 2.7,
-      "ratio": 0.69,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "the-body-shop",
-      "name": "The Body Shop",
-      "tier": "masstige",
-      "recent": 15,
-      "prior": 34,
-      "delta": -19,
-      "share_recent": 3.4,
-      "share_prior": 5.4,
-      "ratio": 0.64,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "rituals",
-      "name": "Rituals Cosmetics",
-      "tier": "masstige",
-      "recent": 2,
-      "prior": 5,
-      "delta": -3,
-      "share_recent": 0.5,
-      "share_prior": 0.8,
-      "ratio": 0.64,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "byredo",
-      "name": "Byredo",
-      "tier": "luxury",
-      "recent": 7,
-      "prior": 17,
-      "delta": -10,
-      "share_recent": 1.6,
-      "share_prior": 2.7,
-      "ratio": 0.61,
-      "basis": "gaining_share"
-    },
-    {
-      "id": "acqua-di-parma",
-      "name": "Acqua di Parma",
-      "tier": "luxury",
-      "recent": 4,
-      "prior": 11,
-      "delta": -7,
-      "share_recent": 0.9,
-      "share_prior": 1.8,
-      "ratio": 0.56,
+      "ratio": 0.83,
       "basis": "gaining_share"
     },
     {
@@ -1835,11 +1751,47 @@
       "name": "NIVEA",
       "tier": "mass",
       "recent": 10,
-      "prior": 27,
-      "delta": -17,
-      "share_recent": 2.3,
-      "share_prior": 4.3,
-      "ratio": 0.54,
+      "prior": 20,
+      "delta": -10,
+      "share_recent": 2.4,
+      "share_prior": 3.1,
+      "ratio": 0.79,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "loccitane",
+      "name": "L'Occitane en Provence",
+      "tier": "premium",
+      "recent": 6,
+      "prior": 14,
+      "delta": -8,
+      "share_recent": 1.5,
+      "share_prior": 2.2,
+      "ratio": 0.69,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "fer-a-cheval",
+      "name": "Fer à Cheval",
+      "tier": "premium",
+      "recent": 1,
+      "prior": 3,
+      "delta": -2,
+      "share_recent": 0.2,
+      "share_prior": 0.5,
+      "ratio": 0.64,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "davines",
+      "name": "Davines",
+      "tier": "premium",
+      "recent": 1,
+      "prior": 3,
+      "delta": -2,
+      "share_recent": 0.2,
+      "share_prior": 0.5,
+      "ratio": 0.64,
       "basis": "gaining_share"
     },
     {
@@ -1847,23 +1799,35 @@
       "name": "OUAI",
       "tier": "premium",
       "recent": 6,
-      "prior": 18,
-      "delta": -12,
-      "share_recent": 1.4,
-      "share_prior": 2.9,
-      "ratio": 0.5,
+      "prior": 17,
+      "delta": -11,
+      "share_recent": 1.5,
+      "share_prior": 2.6,
+      "ratio": 0.58,
       "basis": "gaining_share"
     },
     {
-      "id": "la-roche-posay",
-      "name": "La Roche-Posay",
+      "id": "the-body-shop",
+      "name": "The Body Shop",
       "tier": "masstige",
       "recent": 12,
-      "prior": 38,
-      "delta": -26,
-      "share_recent": 2.7,
-      "share_prior": 6.1,
-      "ratio": 0.46,
+      "prior": 34,
+      "delta": -22,
+      "share_recent": 2.9,
+      "share_prior": 5.3,
+      "ratio": 0.57,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "byredo",
+      "name": "Byredo",
+      "tier": "luxury",
+      "recent": 6,
+      "prior": 19,
+      "delta": -13,
+      "share_recent": 1.5,
+      "share_prior": 3.0,
+      "ratio": 0.52,
       "basis": "gaining_share"
     },
     {
@@ -1871,11 +1835,11 @@
       "name": "Molton Brown",
       "tier": "premium",
       "recent": 3,
-      "prior": 11,
-      "delta": -8,
+      "prior": 10,
+      "delta": -7,
       "share_recent": 0.7,
-      "share_prior": 1.8,
-      "ratio": 0.44,
+      "share_prior": 1.6,
+      "ratio": 0.52,
       "basis": "gaining_share"
     },
     {
@@ -1885,9 +1849,21 @@
       "recent": 4,
       "prior": 15,
       "delta": -11,
-      "share_recent": 0.9,
-      "share_prior": 2.4,
-      "ratio": 0.42,
+      "share_recent": 1.0,
+      "share_prior": 2.3,
+      "ratio": 0.45,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "acqua-di-parma",
+      "name": "Acqua di Parma",
+      "tier": "luxury",
+      "recent": 3,
+      "prior": 12,
+      "delta": -9,
+      "share_recent": 0.7,
+      "share_prior": 1.9,
+      "ratio": 0.44,
       "basis": "gaining_share"
     },
     {
@@ -1899,7 +1875,19 @@
       "delta": -4,
       "share_recent": 0.2,
       "share_prior": 0.8,
-      "ratio": 0.4,
+      "ratio": 0.43,
+      "basis": "gaining_share"
+    },
+    {
+      "id": "la-roche-posay",
+      "name": "La Roche-Posay",
+      "tier": "masstige",
+      "recent": 10,
+      "prior": 40,
+      "delta": -30,
+      "share_recent": 2.4,
+      "share_prior": 6.2,
+      "ratio": 0.41,
       "basis": "gaining_share"
     },
     {
@@ -1910,8 +1898,8 @@
       "prior": 6,
       "delta": -5,
       "share_recent": 0.2,
-      "share_prior": 1.0,
-      "ratio": 0.35,
+      "share_prior": 0.9,
+      "ratio": 0.37,
       "basis": "gaining_share"
     },
     {
@@ -1927,6 +1915,18 @@
       "basis": "gaining_share"
     },
     {
+      "id": "maison-balzac",
+      "name": "Maison Balzac",
+      "tier": "premium",
+      "recent": 0,
+      "prior": 5,
+      "delta": -5,
+      "share_recent": 0.0,
+      "share_prior": 0.8,
+      "ratio": 0.17,
+      "basis": "gaining_share"
+    },
+    {
       "id": "yankee-candle",
       "name": "Yankee Candle",
       "tier": "mass",
@@ -1934,8 +1934,8 @@
       "prior": 31,
       "delta": -29,
       "share_recent": 0.5,
-      "share_prior": 5.0,
-      "ratio": 0.12,
+      "share_prior": 4.8,
+      "ratio": 0.13,
       "basis": "gaining_share"
     }
   ],
@@ -2042,7 +2042,7 @@
     },
     {
       "week": "2026-W44",
-      "count": 321
+      "count": 322
     },
     {
       "week": "2026-W45",
@@ -2050,7 +2050,7 @@
     },
     {
       "week": "2026-W46",
-      "count": 294
+      "count": 295
     },
     {
       "week": "2026-W47",
@@ -2066,7 +2066,7 @@
     },
     {
       "week": "2026-W50",
-      "count": 281
+      "count": 282
     },
     {
       "week": "2026-W51",
@@ -2074,7 +2074,11 @@
     },
     {
       "week": "2026-W52",
-      "count": 125
+      "count": 138
+    },
+    {
+      "week": "2026-W53",
+      "count": 4
     }
   ],
   "tone": [
@@ -2209,22 +2213,22 @@
       "reliable": true
     },
     {
-      "id": "ds-durga",
-      "name": "D.S. & DURGA",
-      "total": 59,
-      "positive": 22,
-      "neutral": 36,
-      "negative": 1,
-      "score": 36,
-      "reliable": true
-    },
-    {
       "id": "acqua-di-parma",
       "name": "Acqua di Parma",
       "total": 65,
       "positive": 23,
       "neutral": 42,
       "negative": 0,
+      "score": 35,
+      "reliable": true
+    },
+    {
+      "id": "ds-durga",
+      "name": "D.S. & DURGA",
+      "total": 60,
+      "positive": 22,
+      "neutral": 37,
+      "negative": 1,
       "score": 35,
       "reliable": true
     },
@@ -2301,8 +2305,8 @@
     {
       "id": "le-labo",
       "name": "Le Labo",
-      "total": 120,
-      "positive": 38,
+      "total": 121,
+      "positive": 39,
       "neutral": 82,
       "negative": 0,
       "score": 32,
@@ -2359,22 +2363,22 @@
       "reliable": true
     },
     {
-      "id": "aesop",
-      "name": "Aesop",
-      "total": 98,
-      "positive": 26,
-      "neutral": 71,
-      "negative": 1,
-      "score": 26,
-      "reliable": true
-    },
-    {
       "id": "la-roche-posay",
       "name": "La Roche-Posay",
       "total": 185,
       "positive": 51,
       "neutral": 129,
       "negative": 5,
+      "score": 25,
+      "reliable": true
+    },
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "total": 99,
+      "positive": 26,
+      "neutral": 72,
+      "negative": 1,
       "score": 25,
       "reliable": true
     },
@@ -2481,9 +2485,9 @@
     {
       "id": "laneige",
       "name": "LANEIGE",
-      "total": 117,
+      "total": 118,
       "positive": 24,
-      "neutral": 91,
+      "neutral": 92,
       "negative": 2,
       "score": 19,
       "reliable": true
@@ -2541,9 +2545,9 @@
     {
       "id": "jo-malone",
       "name": "Jo Malone London",
-      "total": 221,
+      "total": 223,
       "positive": 39,
-      "neutral": 176,
+      "neutral": 178,
       "negative": 6,
       "score": 15,
       "reliable": true
@@ -2551,9 +2555,9 @@
     {
       "id": "diptyque",
       "name": "Diptyque",
-      "total": 128,
+      "total": 129,
       "positive": 19,
-      "neutral": 109,
+      "neutral": 110,
       "negative": 0,
       "score": 15,
       "reliable": true
@@ -2561,9 +2565,9 @@
     {
       "id": "crown-affair",
       "name": "Crown Affair",
-      "total": 81,
+      "total": 82,
       "positive": 13,
-      "neutral": 67,
+      "neutral": 68,
       "negative": 1,
       "score": 15,
       "reliable": true
@@ -2571,9 +2575,9 @@
     {
       "id": "byredo",
       "name": "Byredo",
-      "total": 102,
+      "total": 103,
       "positive": 14,
-      "neutral": 88,
+      "neutral": 89,
       "negative": 0,
       "score": 14,
       "reliable": true
@@ -2671,8 +2675,8 @@
     {
       "id": "bath-body-works",
       "name": "Bath & Body Works",
-      "total": 406,
-      "positive": 51,
+      "total": 407,
+      "positive": 52,
       "neutral": 345,
       "negative": 10,
       "score": 10,
@@ -2751,9 +2755,9 @@
     {
       "id": "boy-smells",
       "name": "Boy Smells",
-      "total": 27,
+      "total": 28,
       "positive": 2,
-      "neutral": 24,
+      "neutral": 25,
       "negative": 1,
       "score": 4,
       "reliable": true
@@ -2936,17 +2940,19 @@
       ],
       "median_norm_usd": 40.52,
       "avg_price_index": 203,
-      "news_count": 128,
+      "news_count": 129,
       "latest_news": {
-        "title": "Diptyque Is Creating a Scented Garden at the British Museum - Haute Living",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZXBUS0JDUERPbTUtWlB6Mk9ZMElXcW9mRU5VNkRFTUxHanJFRmxYWDRUTENMOHFxd3NVMDdqMV9zQjF6aTc1MXlBcThrdlowSVZYaXZLYXJ4R2dnY1lFLXlHNkRyREI2dXlwNVcxUDlmTFloa2RjcHFveWN6R0JVdlVYZlZ6a0VSNTAw?oc=5",
-        "published": "2026-12-22",
+        "title": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy - Jing Daily",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TFNlUWZVRnJoTUJRUjZoeUxMcmF0VzhvMkJqZXZxQ0lLOVh1cGZSQjY1OVlwVDJHOUk5bTRmVTJDZ1JaaC1PSDlLSjF3emwxZTN5X01LTnA3ekQtR2ZoeGtOeVJneXNxbHkw?oc=5",
+        "published": "2026-12-27",
         "brand": "diptyque",
-        "source": "Haute Living",
+        "source": "Jing Daily",
         "region": "global",
         "scope": "brand",
-        "summary": "Diptyque Is Creating a Scented Garden at the British Museum &nbsp;&nbsp; Haute Living",
-        "tags": [],
+        "summary": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy &nbsp;&nbsp; Jing Daily",
+        "tags": [
+          "campaign_pr"
+        ],
         "brand_name": "Diptyque",
         "tone": "neutral"
       }
@@ -2995,7 +3001,7 @@
       ],
       "median_norm_usd": 18.99,
       "avg_price_index": 142,
-      "news_count": 120,
+      "news_count": 121,
       "latest_news": {
         "title": "A new year begins with a new scent. Welcoming the new year with Le Labo - Web Magazine OPENERS",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyRjZZMGpyNUlqejRiWEJVOU5VZnRzaWZNay1TbEJISHh6dFIyYUV2c2duaE51SVdhcGZhM3NoUjVXN09mdlM2UVdDSU50UTNJQTNIbW5hRnVLWU5TZHVROV9UMA?oc=5",
@@ -3055,17 +3061,19 @@
       ],
       "median_norm_usd": 39.58,
       "avg_price_index": 238,
-      "news_count": 102,
+      "news_count": 103,
       "latest_news": {
-        "title": "Byredo Mojave Ghost review: my most complimented skin scent - Stylist",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDF5LUtXLVdCdjdURUhwaXVvVTlRX1pGa3BYYzZVQ3pYMDJSUUQ5UkNhd2MtLVAydmxlcFpfWWN5aG1ySEh0amJTQW9GMEVVLWNqODdGUUt1VEg0Z0ktX3NUSklXaEN5cFBzUnRiQjR4bkpENE1zT1NPQ09WbTlzdWtlSQ?oc=5",
-        "published": "2026-12-26",
+        "title": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy - Jing Daily",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TFNlUWZVRnJoTUJRUjZoeUxMcmF0VzhvMkJqZXZxQ0lLOVh1cGZSQjY1OVlwVDJHOUk5bTRmVTJDZ1JaaC1PSDlLSjF3emwxZTN5X01LTnA3ekQtR2ZoeGtOeVJneXNxbHkw?oc=5",
+        "published": "2026-12-27",
         "brand": "byredo",
-        "source": "Stylist",
+        "source": "Jing Daily",
         "region": "global",
         "scope": "brand",
-        "summary": "Byredo Mojave Ghost review: my most complimented skin scent &nbsp;&nbsp; Stylist",
-        "tags": [],
+        "summary": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy &nbsp;&nbsp; Jing Daily",
+        "tags": [
+          "campaign_pr"
+        ],
         "brand_name": "Byredo",
         "tone": "neutral"
       }
@@ -3118,17 +3126,19 @@
       ],
       "median_norm_usd": 12.5,
       "avg_price_index": 93,
-      "news_count": 98,
+      "news_count": 99,
       "latest_news": {
-        "title": "Every Aesop fragrance, ranked by how good they smell on your boyfriend’s jumper - British GQ",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTF5aXUzeTlnQnp6c0dJLS1Hdl9nZENic0NjLS1KS1p2NFVSdGx0YkNEck1hV0dqZHFmUDA3Qk5Ga2hOaUpqYjVSZkFiOENzaFE2WmxXOGFPVHZsRTNhTFVRMjBXZ2Zqb2tOU2VFdzZXZmx3cHcwUGRNQnFvV3lkYWd3ZG5RZmVFZ1RIT21BdDNoMDIyUlpQLWMyQS1xRVlmXzIwSzZkYnNxMFUxTkZ6ZWczNGU5UQ?oc=5",
-        "published": "2026-12-11",
+        "title": "Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop - Lifestyle.INQ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5REtZZVZmeElNRjJEWUZGcTFTeTJpdUtjdDZGYVBFTExkRHRpUXNzQUlORDQ3TVJiLTFiQlVPRzRHVFkybHlicU10WlNEYlNQM3Z4cVJ5anJwakZ2UVJqQ0lteFVxRG9kWnVzTzJmdjHSAXZBVV95cUxOWllJY1JRazUwX01rbU85NnpLcFpkUjhCRm90R05ra184TUJRQnZ6VGtNWFpyRmJEaHVmdTVSOFJvc2RkYTNfWEljT2g5akxYNF9kRTRLZVF5cE9jQTNTTFBacjZicks0ajhhTzFVSWxZb0t3Z1F3?oc=5",
+        "published": "2026-12-27",
         "brand": "aesop",
-        "source": "British GQ",
+        "source": "Lifestyle.INQ",
         "region": "global",
         "scope": "brand",
-        "summary": "Every Aesop fragrance, ranked by how good they smell on your boyfriend’s jumper &nbsp;&nbsp; British GQ",
-        "tags": [],
+        "summary": "Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop &nbsp;&nbsp; Lifestyle.INQ",
+        "tags": [
+          "retail_expansion"
+        ],
         "brand_name": "Aesop",
         "tone": "neutral"
       }
@@ -3513,16 +3523,16 @@
       ],
       "median_norm_usd": 40.0,
       "avg_price_index": 159,
-      "news_count": 221,
+      "news_count": 223,
       "latest_news": {
-        "title": "Nordstrom’s End of Season Clearance sale has beauty faves and designer labels for up to 60% off - Page Six",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUpzWm5QVEdJYWxtTUFhOXF0NmZCTzlWX2JHdjVvenlWSVpVblc1dUxTdnh2bktYX1pqa0xBNklvLTBEZWd2WHNSYmtlRFhDdmVpUWVkU1E1dlFLTUpzNmFfeHF2c3psbVBTYWcwX1JTazRZcVBKdnNBcXJMYlpnVzdBQmpDWlJjOXF3QVdaV0VSd3RuRWVjWEhDaXpwRXFBMnFLYUR1bzJpYV9xR0JZR0F0MGpHUGNz?oc=5",
-        "published": "2026-12-24",
+        "title": "I wore this Jo Malone perfume for one day and got so many compliments - Liverpool Echo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUEJOWU1hMUlsYmR6UDc5SEtaejJDejhZVEJjbzhzVTg1Q1E5c3RjVUdHMkR3M0NmbUtVUEZial9KaGg4UDJ4TjlWU0pRbWVTOTltSXpnWmd0ZVAydHVVRHpRSlNKR1NMV2oya2VfSG1mZlNOOTZmaE5pT3V0OHlQWDJXakEwN0p1eDlJM0Vn0gGTAUFVX3lxTE51M1FxWmoxcGZyUnVPczNrUzBYN2xXZVMwSXF0M09jTjVSWTdvZDVhTVFwUDRxb1FieTVzWkItcHJSQ0JnZHBtRC1QbHRwSHNIRTE1YW91RXRjYmVMTUJ3blloakZDb09MZTRKb0xBWHZ2a1FfX2lQSlllSHVaUVZ3bXlGTXd5MG1SLUJ6am5TbDBuTQ?oc=5",
+        "published": "2026-12-28",
         "brand": "jo-malone",
-        "source": "Page Six",
+        "source": "Liverpool Echo",
         "region": "global",
         "scope": "brand",
-        "summary": "Nordstrom’s End of Season Clearance sale has beauty faves and designer labels for up to 60% off &nbsp;&nbsp; Page Six",
+        "summary": "I wore this Jo Malone perfume for one day and got so many compliments &nbsp;&nbsp; Liverpool Echo",
         "tags": [],
         "brand_name": "Jo Malone London",
         "tone": "neutral"
@@ -4175,17 +4185,19 @@
       ],
       "median_norm_usd": 6.57,
       "avg_price_index": 25,
-      "news_count": 406,
+      "news_count": 407,
       "latest_news": {
-        "title": "Nostalgia in a Bottle! Bath & Body Works Is Bringing Back These Iconic Fragrances, and We Couldn’t Be Happier - Who What Wear",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXFTNUdoTk5aR1o1eFBQLWpiVUxpWmNuVFdDN1hJajBiRE9XRGdVbTlRbUJ1Tzhyc3VYT0lKVDFuRXpWcEJ1czFBaFE4Nk15YXFvck43NHRGb0ViOW9FTXluWXRNdkhoTXVzUGt3YTNHWTZlM0RDZGQxSlNlTEZZbzJlNFkweDJLai1N?oc=5",
-        "published": "2026-12-26",
+        "title": "Bath & Body Works Reopens The Vault With Returning Y2K Fragrances",
+        "url": "https://retailboss.co/bath-body-works-reopens-the-vault-with-returning-y2k-fragrances/",
+        "published": "2026-12-27",
         "brand": "bath-body-works",
-        "source": "Who What Wear",
+        "source": "RetailBoss",
         "region": "global",
-        "scope": "brand",
-        "summary": "Nostalgia in a Bottle! Bath & Body Works Is Bringing Back These Iconic Fragrances, and We Couldn’t Be Happier &nbsp;&nbsp; Who What Wear",
-        "tags": [],
+        "scope": "trade",
+        "summary": "White Citrus, Midnight Pomegranate and Sensual Amber return as the retailer begins its December Semi-Annual Sale.",
+        "tags": [
+          "retail_expansion"
+        ],
         "brand_name": "Bath & Body Works",
         "tone": "positive"
       }
@@ -4368,7 +4380,7 @@
       ],
       "median_norm_usd": 34.34,
       "avg_price_index": 90,
-      "news_count": 59,
+      "news_count": 60,
       "latest_news": {
         "title": "A scent of Yucatán - Boutique Hotelier USA",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iczV4ZUNEX1NjLWhWSmp3NktGZ0JUaEE1amtSeDhtN3F2NjJ6R2xYSmJrZEpxallFcEI1R191UC1JaThrSVlPd3BNQjE0eDkzUkUzZHhHX3hYZWtpSHhDSjk2ZF90WVlYdWdvSk9DcTlGMU40UTZNby05LUU1OUE?oc=5",
@@ -4415,7 +4427,7 @@
       ],
       "median_norm_usd": 17.5,
       "avg_price_index": 46,
-      "news_count": 27,
+      "news_count": 28,
       "latest_news": {
         "title": "These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here's What's Left - Billboard",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEgzc1cyMkhuVU1KUVhhWUxkMEw5RVhHTUo0Y0VEcDRpZHBhNU9TVmlJd3c5eW1YN3p0OC0xLUhEUjB2N2VLaGhIR2xtOWU0bHE3Q0RDeTRUSUJ3eTVLN3BJeV8zNE1UdjlzbGR5amcwZmRoUVp6MThSaGd1MVJSeEdqNVFjTURrRGptX3V0bTB1M1VyYV9HR0Q3V3dFeXd2U1VoSEhKWTkyNFk4TEdZUDQyRU8tSmtCWTEyLU10WFY3LTJ1bm40dA?oc=5",
@@ -5553,7 +5565,7 @@
       ],
       "median_norm_usd": 48,
       "avg_price_index": 62,
-      "news_count": 81,
+      "news_count": 82,
       "latest_news": {
         "title": "Who Is Adria Arjona? Age, Father, Andor and What’s Next - Digital Boom",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTXcyZFY3LUdZRWNVTW5qSXI3MkFiR3hIM2NxM3U1MTE4OTd6c0k3WGt1SnNDTGJpTHMyc3FIWjFsMHJZV1BRcmNDVThHc21BQXpKZXZKTXRHZw?oc=5",
@@ -7148,19 +7160,19 @@
       ],
       "median_norm_usd": 120.0,
       "avg_price_index": 75,
-      "news_count": 117,
+      "news_count": 118,
       "latest_news": {
-        "title": "These are the best Korean skincare brands for glass skin and a healthy skin barrier - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUxCd1h6dlVxczE3N0dBV0wyd21kV1ppT2NKVnBjcXRJQ0gxSEJTem5EQ1FnR1hLX1prTXRpWWdMY2g0SWNoMU9VMkR3RS1BMGs1VDJneFRyMl9FcERvUTQ4RG41U0JZTVFVN0lJMkllaDFuc1EyTWJBWHNWaXo2cUFaZ212WTdWeGxVQXdIZ2h3dlJaOGdaWUVfby0zWDlBU0RlaHpKc3pVdUhTdVhtcg?oc=5",
-        "published": "2026-12-17",
+        "title": "Laneige PR: The 2017 Sephora Bet and Sydney Sweeney Era - Everything-PR",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUo5dDg4YmF5c2xBV2JDU1M1SEJscmJxeGdGR3JFYVZSWmRJZ0dMY2NoN1RKQ19SXzFpWWdPN3paYVpFNWlYZVl1NHpybWRrbUVseVhPUW9UdjFGZFlxbE51ejczQnk3MDk4M2h4c0JMQjBhSlAxUHV1MjdOWXNxMDk0RDlaSXh0UFhQZU8xTQ?oc=5",
+        "published": "2026-12-26",
         "brand": "laneige",
-        "source": "The Independent",
+        "source": "Everything-PR",
         "region": "global",
         "scope": "brand",
-        "summary": "These are the best Korean skincare brands for glass skin and a healthy skin barrier &nbsp;&nbsp; The Independent",
+        "summary": "Laneige PR: The 2017 Sephora Bet and Sydney Sweeney Era &nbsp;&nbsp; Everything-PR",
         "tags": [],
         "brand_name": "LANEIGE",
-        "tone": "positive"
+        "tone": "neutral"
       }
     },
     {
@@ -17187,6 +17199,63 @@
   ],
   "news": [
     {
+      "title": "I wore this Jo Malone perfume for one day and got so many compliments - Liverpool Echo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUEJOWU1hMUlsYmR6UDc5SEtaejJDejhZVEJjbzhzVTg1Q1E5c3RjVUdHMkR3M0NmbUtVUEZial9KaGg4UDJ4TjlWU0pRbWVTOTltSXpnWmd0ZVAydHVVRHpRSlNKR1NMV2oya2VfSG1mZlNOOTZmaE5pT3V0OHlQWDJXakEwN0p1eDlJM0Vn0gGTAUFVX3lxTE51M1FxWmoxcGZyUnVPczNrUzBYN2xXZVMwSXF0M09jTjVSWTdvZDVhTVFwUDRxb1FieTVzWkItcHJSQ0JnZHBtRC1QbHRwSHNIRTE1YW91RXRjYmVMTUJ3blloakZDb09MZTRKb0xBWHZ2a1FfX2lQSlllSHVaUVZ3bXlGTXd5MG1SLUJ6am5TbDBuTQ?oc=5",
+      "published": "2026-12-28",
+      "brand": "jo-malone",
+      "source": "Liverpool Echo",
+      "region": "global",
+      "scope": "brand",
+      "summary": "I wore this Jo Malone perfume for one day and got so many compliments &nbsp;&nbsp; Liverpool Echo",
+      "tags": [],
+      "brand_name": "Jo Malone London",
+      "tone": "neutral"
+    },
+    {
+      "title": "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
+      "url": "https://wwd.com/beauty-industry-news/skin-care/dr-idriss-skincare-retinol-cream-launch-sephora-1239508669/",
+      "published": "2026-12-28",
+      "brand": null,
+      "source": "WWD Beauty",
+      "region": "global",
+      "scope": "trade",
+      "summary": "As retinol booms for its antiaging properties, Dr. Idriss Skincare will unveil two inaugural offerings in the category.",
+      "tags": [],
+      "brand_name": null,
+      "tone": "positive"
+    },
+    {
+      "title": "2026 in Review | LVMH: Portfolio Transformation, Corporate Restructuring and the Evolution of Luxury Cosmetics",
+      "url": "https://www.globalcosmeticsnews.com/2026-in-review-lvmh-portfolio-transformation-corporate-restructuring-and-the-evolution-of-luxury-cosmetics/",
+      "published": "2026-12-28",
+      "brand": null,
+      "source": "Global Cosmetics News",
+      "region": "global",
+      "scope": "trade",
+      "summary": "Throughout 2026, LVMH reassessed its global luxury portfolio through strategic divestments, corporate restructuring, executive appointments and investment in cosmetics innovation. \n The post  2026 in Review | LVMH: Portfolio Transformation, Corporate Restructuring and the Evolution of Luxury Cosmetics  appeared first on  Global Cosmetics News .",
+      "tags": [
+        "corporate"
+      ],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
+      "title": "Guerlain Introduces a Cheval Blanc Rouge G Case for New Year 2027",
+      "url": "https://retailboss.co/guerlain-introduces-a-cheval-blanc-rouge-g-case-for-new-year-2027/",
+      "published": "2026-12-28",
+      "brand": null,
+      "source": "RetailBoss",
+      "region": "global",
+      "scope": "trade",
+      "summary": "The limited-edition taupe lipstick case carries Cheval Blanc branding alongside Guerlain’s beauty and wellness offering in Courchevel.",
+      "tags": [
+        "product_launch",
+        "collaboration"
+      ],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
       "title": "2026 in Review | Shiseido: Corporate Restructuring, Scientific Innovation and the Return to Profit Growth",
       "url": "https://www.globalcosmeticsnews.com/2026-in-review-shiseido-corporate-restructuring-scientific-innovation-and-the-return-to-profit-growth/",
       "published": "2026-12-27",
@@ -17227,6 +17296,135 @@
       "scope": "trade",
       "summary": "U.S. search interest rose 500% for Kujten scarves and 250% for RoC’s Triple Serum compared with the previous week.",
       "tags": [],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
+      "title": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy - Jing Daily",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TFNlUWZVRnJoTUJRUjZoeUxMcmF0VzhvMkJqZXZxQ0lLOVh1cGZSQjY1OVlwVDJHOUk5bTRmVTJDZ1JaaC1PSDlLSjF3emwxZTN5X01LTnA3ekQtR2ZoeGtOeVJneXNxbHkw?oc=5",
+      "published": "2026-12-27",
+      "brand": "diptyque",
+      "source": "Jing Daily",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy &nbsp;&nbsp; Jing Daily",
+      "tags": [
+        "campaign_pr"
+      ],
+      "brand_name": "Diptyque",
+      "tone": "neutral"
+    },
+    {
+      "title": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy - Jing Daily",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54TFNlUWZVRnJoTUJRUjZoeUxMcmF0VzhvMkJqZXZxQ0lLOVh1cGZSQjY1OVlwVDJHOUk5bTRmVTJDZ1JaaC1PSDlLSjF3emwxZTN5X01LTnA3ekQtR2ZoeGtOeVJneXNxbHkw?oc=5",
+      "published": "2026-12-27",
+      "brand": "byredo",
+      "source": "Jing Daily",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Christmas beauty campaigns 2026: Diptyque, Byredo, Refy &nbsp;&nbsp; Jing Daily",
+      "tags": [
+        "campaign_pr"
+      ],
+      "brand_name": "Byredo",
+      "tone": "neutral"
+    },
+    {
+      "title": "Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop - Lifestyle.INQ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5REtZZVZmeElNRjJEWUZGcTFTeTJpdUtjdDZGYVBFTExkRHRpUXNzQUlORDQ3TVJiLTFiQlVPRzRHVFkybHlicU10WlNEYlNQM3Z4cVJ5anJwakZ2UVJqQ0lteFVxRG9kWnVzTzJmdjHSAXZBVV95cUxOWllJY1JRazUwX01rbU85NnpLcFpkUjhCRm90R05ra184TUJRQnZ6VGtNWFpyRmJEaHVmdTVSOFJvc2RkYTNfWEljT2g5akxYNF9kRTRLZVF5cE9jQTNTTFBacjZicks0ajhhTzFVSWxZb0t3Z1F3?oc=5",
+      "published": "2026-12-27",
+      "brand": "aesop",
+      "source": "Lifestyle.INQ",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Festive finds and fresh retail openings: Two Chic Manila, FitFlop, and Aesop &nbsp;&nbsp; Lifestyle.INQ",
+      "tags": [
+        "retail_expansion"
+      ],
+      "brand_name": "Aesop",
+      "tone": "neutral"
+    },
+    {
+      "title": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3TGljdlcxYzlEM1pUZnM5Rjc3MEpiOExfWF9saVNlcUltdUJ1b2tMMFZhR2dpYmRaVG9oNGR5VEZ5YWdieXk5bU0xcTlKQ1hvbmRJdUtYZFJGVmwxM1BZdXdOLU5EN3IzaDdNc1dYN1ZReVRLVmhmU2JDVHFRQQ?oc=5",
+      "published": "2026-12-27",
+      "brand": "jo-malone",
+      "source": "Yahoo News Singapore",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter &nbsp;&nbsp; Yahoo News Singapore",
+      "tags": [],
+      "brand_name": "Jo Malone London",
+      "tone": "neutral"
+    },
+    {
+      "title": "Historic Paris department store BHV has shut its doors for good",
+      "url": "https://www.premiumbeautynews.com/en/historic-paris-department-store,28750",
+      "published": "2026-12-27",
+      "brand": null,
+      "source": "Premium Beauty News",
+      "region": "global",
+      "scope": "trade",
+      "summary": "The landmark BHV (“Bazar de l'Hôtel de Ville ») department store in central Paris, long beloved for providing generations of Parisians with everything from perfumes and cosmetics, to high-end pens, unique doorknobs, and fashion, shut its doors for good on Sunday, December 27, after 170 years of business.   For many who recall the store in its prime, it was a sad day. DIY enthusiasts, budding chef",
+      "tags": [
+        "retail_expansion"
+      ],
+      "brand_name": null,
+      "tone": "positive"
+    },
+    {
+      "title": "Le BHV, emblématique grand magasin du centre de Paris, a fermé ses portes",
+      "url": "https://www.premiumbeautynews.com/fr/le-bhv-emblematique-grand-magasin,28749",
+      "published": "2026-12-27",
+      "brand": null,
+      "source": "Premium Beauty News",
+      "region": "global",
+      "scope": "trade",
+      "summary": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien du quartier du Marais, a fermé définitivement ses portes dimanche 27 décembre après 170 années d'existence. Célèbre pour son rayon quincaillerie et bricolage, le magasin proposait aussi bien des articles de modes, que des parfums et cosmétiques, des livres et de la papèterie.   Sur les portes vitrées du magasin, des passants",
+      "tags": [],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
+      "title": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
+      "url": "https://wwd.com/beauty-industry-news/fragrance/nine-holiday-fragrance-gift-sets-take-edge-off-winter-1239509653/",
+      "published": "2026-12-27",
+      "brand": null,
+      "source": "WWD Beauty",
+      "region": "global",
+      "scope": "trade",
+      "summary": "Attention shoppers: From Givenchy to Jo Malone, these British fragrance sets promise a winter full of scented warmth.",
+      "tags": [],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
+      "title": "Bath & Body Works Reopens The Vault With Returning Y2K Fragrances",
+      "url": "https://retailboss.co/bath-body-works-reopens-the-vault-with-returning-y2k-fragrances/",
+      "published": "2026-12-27",
+      "brand": "bath-body-works",
+      "source": "RetailBoss",
+      "region": "global",
+      "scope": "trade",
+      "summary": "White Citrus, Midnight Pomegranate and Sensual Amber return as the retailer begins its December Semi-Annual Sale.",
+      "tags": [
+        "retail_expansion"
+      ],
+      "brand_name": "Bath & Body Works",
+      "tone": "positive"
+    },
+    {
+      "title": "CJ Olive Young Opens Its Largest Wellness Store in Seoul’s Hongdae District",
+      "url": "https://retailboss.co/cj-olive-young-opens-its-largest-wellness-store-in-seouls-hongdae-district/",
+      "published": "2026-12-27",
+      "brand": null,
+      "source": "RetailBoss",
+      "region": "global",
+      "scope": "trade",
+      "summary": "The eighth Olive Better store puts nutrition and skin care on the same floor in a district popular with young shoppers and tourists.",
+      "tags": [
+        "retail_expansion"
+      ],
       "brand_name": null,
       "tone": "neutral"
     },
@@ -17391,6 +17589,51 @@
       "scope": "trade",
       "summary": "Italy’s competition authority is examining the reference prices on outlet-only leather goods and how Coccinelle describes where they are made.",
       "tags": [],
+      "brand_name": null,
+      "tone": "neutral"
+    },
+    {
+      "title": "Laneige PR: The 2017 Sephora Bet and Sydney Sweeney Era - Everything-PR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUo5dDg4YmF5c2xBV2JDU1M1SEJscmJxeGdGR3JFYVZSWmRJZ0dMY2NoN1RKQ19SXzFpWWdPN3paYVpFNWlYZVl1NHpybWRrbUVseVhPUW9UdjFGZFlxbE51ejczQnk3MDk4M2h4c0JMQjBhSlAxUHV1MjdOWXNxMDk0RDlaSXh0UFhQZU8xTQ?oc=5",
+      "published": "2026-12-26",
+      "brand": "laneige",
+      "source": "Everything-PR",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Laneige PR: The 2017 Sephora Bet and Sydney Sweeney Era &nbsp;&nbsp; Everything-PR",
+      "tags": [],
+      "brand_name": "LANEIGE",
+      "tone": "neutral"
+    },
+    {
+      "title": "SalonCentric expands in Canada with the acquisition of Maritime Beauty Supply",
+      "url": "https://www.premiumbeautynews.com/en/saloncentric-expands-in-canada,28748",
+      "published": "2026-12-26",
+      "brand": null,
+      "source": "Premium Beauty News",
+      "region": "global",
+      "scope": "trade",
+      "summary": "L'Oréal Canada's subsidiary dedicated to distributing products for beauty professionals has acquired the assets of Maritime Beauty Supply from its current owner, Founders East.  \nFounded in 1966 by Maurice Doucet, Maritime Beauty Supply is a distributor of beauty products that serves professionals across Atlantic Canada. With 17 stores and 152 employees, it supports salon owners, stylists, barber",
+      "tags": [
+        "retail_expansion",
+        "corporate"
+      ],
+      "brand_name": null,
+      "tone": "positive"
+    },
+    {
+      "title": "SalonCentric s'étend au Canada avec l'acquisition de Maritime Beauty Supply",
+      "url": "https://www.premiumbeautynews.com/fr/saloncentric-s-etend-au-canada,28747",
+      "published": "2026-12-26",
+      "brand": null,
+      "source": "Premium Beauty News",
+      "region": "global",
+      "scope": "trade",
+      "summary": "La filiale de L'Oréal Canada spécialisée dans la distribution de produits pour les professionnels de la beauté a fait l'acquisition des actifs de Maritime Beauty Supply auprès de son actuel propriétaire, Founders East.  \nFondé en 1966 par Maurice Doucet, Maritime Beauty Supply est un distributeur de produits de beauté dédié aux professionnels de la région du Canada atlantique. Avec 17 boutiques e",
+      "tags": [
+        "retail_expansion",
+        "corporate"
+      ],
       "brand_name": null,
       "tone": "neutral"
     },
@@ -18042,6 +18285,21 @@
       ],
       "brand_name": null,
       "tone": "negative"
+    },
+    {
+      "title": "These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here’s What’s Left - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlYwNjRQc1REdVBxTXRKUGdVTTV6d09SRkdmTl95TEJiZzlmcGZBUm5uYWxhMDNNdERpZzkwT3dWN2xqLWtWNWtjM0dhVnhsRG8wbTdLODJ5WWJhcnpqdnF6OFB3YXZsVkxseldEcW5RdXI2Z2R6dDc0ZDRYSDJPVG85S3hvSUNJVXVUWDhvRTJNdlhMOXdDWXA2cWpydVFKWVY5Z1Rn?oc=5",
+      "published": "2026-12-23",
+      "brand": "boy-smells",
+      "source": "Yahoo",
+      "region": "global",
+      "scope": "brand",
+      "summary": "These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here’s What’s Left &nbsp;&nbsp; Yahoo",
+      "tags": [
+        "collaboration"
+      ],
+      "brand_name": "Boy Smells",
+      "tone": "neutral"
     },
     {
       "title": "My Go-To Cream Prevents My Hands from Cracking in the Winter — Shoppers Agree It’s ‘Rich Without Being Heavy’ - People.com",
@@ -18940,19 +19198,6 @@
       "tone": "positive"
     },
     {
-      "title": "Pierce Brosnan Movies and TV Shows, MobLand to GoldenEye - Digital Boom",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWMmxrODF3MzhleE1FcHhTX3hHU2hiMlV0a2RMTURwdkdhbFpVN0lZcXRickcxUUNSZFRsYlpScDgyaFk5NGl4ZllVSDAxNGlEVTgyaGNaUXAzTi0wcllFanpoeFktRXgyS3lqTmxaSVdGQWVTc2Jz?oc=5",
-      "published": "2026-12-20",
-      "brand": "crown-affair",
-      "source": "Digital Boom",
-      "region": "uae",
-      "scope": "brand",
-      "summary": "Pierce Brosnan Movies and TV Shows, MobLand to GoldenEye &nbsp;&nbsp; Digital Boom",
-      "tags": [],
-      "brand_name": "Crown Affair",
-      "tone": "positive"
-    },
-    {
       "title": "GRAZIA Exclusive: Tom Ford Makeup Artist Lucy Bridge Reveals the Surprising Beauty Move That Turns Heads - Grazia",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEJxZTQ0T1Z2WUlnYVk2TWxtamxzVHpLY0kzR3ZmS2k4Vk1UaDVyTzh5LVRaTHgzYlZPNndfci0zUjd5YUFsMm10d1htcjV5MFpwZlpHSUliRFBRZnkyU0Z4eWRXbENSZjhyeDQxRUk0SWZkcm1hai1GaXRkUVJGeDV1X2wtc2psS0lkSjJjZEx1MUR1bGk2eThNNDFXS1BocVRtdThXMmNDWW94Y2cw?oc=5",
       "published": "2026-12-20",
@@ -19145,6 +19390,19 @@
       "tags": [],
       "brand_name": "La Roche-Posay",
       "tone": "neutral"
+    },
+    {
+      "title": "Pierce Brosnan Movies and TV Shows, MobLand to GoldenEye - Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWMmxrODF3MzhleE1FcHhTX3hHU2hiMlV0a2RMTURwdkdhbFpVN0lZcXRickcxUUNSZFRsYlpScDgyaFk5NGl4ZllVSDAxNGlEVTgyaGNaUXAzTi0wcllFanpoeFktRXgyS3lqTmxaSVdGQWVTc2Jz?oc=5",
+      "published": "2026-12-19",
+      "brand": "crown-affair",
+      "source": "Digital Boom",
+      "region": "uae",
+      "scope": "brand",
+      "summary": "Pierce Brosnan Movies and TV Shows, MobLand to GoldenEye &nbsp;&nbsp; Digital Boom",
+      "tags": [],
+      "brand_name": "Crown Affair",
+      "tone": "positive"
     },
     {
       "title": "A Cozier Home Is a Click Away Thanks to These Elevated Little Luxuries You’ll Love This Winter—From $34 - Real Simple",
@@ -23181,21 +23439,6 @@
       "tone": "neutral"
     },
     {
-      "title": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success - BeautyMatter",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGtuRi1iYjl5Y1VCZUlUSFNadWRZejFzMnQtMnBYWDBCbzVzeTJxLVptRmpkUWh0WDlwV2ZKanRzUlJyNGo0RG5JVDRRRjhnNFVIeXJoUnFaeWo0a1ltMVRYWHVqN0NsTk1lZkdzZV9oMHpPQ20xSV94bGY1U2JRaXZwS1puVTlq?oc=5",
-      "published": "2026-12-11",
-      "brand": null,
-      "source": "BeautyMatter",
-      "region": "global",
-      "scope": "trade",
-      "summary": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success &nbsp;&nbsp; BeautyMatter",
-      "tags": [
-        "corporate"
-      ],
-      "brand_name": null,
-      "tone": "positive"
-    },
-    {
       "title": "“Great design goes beyond aesthetics,” Rania Elqadah, IDP Direct",
       "url": "https://www.premiumbeautynews.com/en/great-design-goes-beyond,28681",
       "published": "2026-12-11",
@@ -23301,6 +23544,21 @@
       "summary": "Amouage: Where It Is From and Who Owns the Perfume House &nbsp;&nbsp; Digital Boom",
       "tags": [],
       "brand_name": "Amouage",
+      "tone": "positive"
+    },
+    {
+      "title": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success - BeautyMatter",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGtuRi1iYjl5Y1VCZUlUSFNadWRZejFzMnQtMnBYWDBCbzVzeTJxLVptRmpkUWh0WDlwV2ZKanRzUlJyNGo0RG5JVDRRRjhnNFVIeXJoUnFaeWo0a1ltMVRYWHVqN0NsTk1lZkdzZV9oMHpPQ20xSV94bGY1U2JRaXZwS1puVTlq?oc=5",
+      "published": "2026-12-10",
+      "brand": null,
+      "source": "BeautyMatter",
+      "region": "global",
+      "scope": "trade",
+      "summary": "Biodance Targets $880 Million in Revenue Beyond Viral K-Beauty Success &nbsp;&nbsp; BeautyMatter",
+      "tags": [
+        "corporate"
+      ],
+      "brand_name": null,
       "tone": "positive"
     },
     {
@@ -24132,6 +24390,19 @@
       "tags": [],
       "brand_name": "Crown Affair",
       "tone": "neutral"
+    },
+    {
+      "title": "Fragrance Expert Reveals Why 'Another 13' by Le Labo Is the Best Classic Scent for Women Over 50 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUFNWTJYYWh3SjhPNjd2NjJxOVlJTFE2eDloLTFWU2VzUVNjaV93d2FYMGNpNnBTai1KMTRIdndNdElXc1JqZE5MZDA2ZV9zM0RhV3R4NXhBMlBaNXRxOEd0ckpib1lUc2Rod09CbXh2bDVWaThkWVBGaXljSll4LXFSWTE3NmF4LXNka3Z3aW5LRGt0OXVudUJBMDlTc1JvNU4wOFZSWQ?oc=5",
+      "published": "2026-12-10",
+      "brand": "le-labo",
+      "source": "Yahoo",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Fragrance Expert Reveals Why 'Another 13' by Le Labo Is the Best Classic Scent for Women Over 50 &nbsp;&nbsp; Yahoo",
+      "tags": [],
+      "brand_name": "Le Labo",
+      "tone": "positive"
     },
     {
       "title": "Diptyque announces upcoming partnership with British Museum - Cosmetics Business",
@@ -42328,6 +42599,19 @@
       "tone": "neutral"
     },
     {
+      "title": "There Is One Reason To See Michael B. Jordan's Heist Movie 'The Thomas Crown Affair' And It's Adria Arjona - Barstool Sports",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXh1eVp1UmJYb2VYWjJZbks0Z3QtMHd6V0JOY0JOX2ctNjFSbmxCYVBRcS1pWGlMTEN1ekxUb0FkbnZkX0hCbk5YSms2d2FuR3FGMEFIV3VkLVRRWWdkY2VRSmF3cGNzZmZ6dHFhNnl2TlpKeUVLclV2cllYZG92UDF4X19zMVNKWm5Wa0VfLU1GQkhEby1TTHMyZ2thOVY3OXJQcWllNDgzZmR2VWVNRURkcFpnckFhMjFVRQ?oc=5",
+      "published": "2026-11-12",
+      "brand": "crown-affair",
+      "source": "Barstool Sports",
+      "region": "uae",
+      "scope": "brand",
+      "summary": "There Is One Reason To See Michael B. Jordan's Heist Movie 'The Thomas Crown Affair' And It's Adria Arjona &nbsp;&nbsp; Barstool Sports",
+      "tags": [],
+      "brand_name": "Crown Affair",
+      "tone": "neutral"
+    },
+    {
       "title": "Molton Brown’s Advent calendar has $645 worth of beauty for $325 - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWTdOQ0ExX0hJekZKTEM3b0tZbXE0NVB2QklMeGs2TXEtLW1ycHMzRkdUbDRSd2luU2tZdkFlOHZnemtZTGRFcWhpVldSOGp2ZUU5RGhfZVZLYjNobUY2TFBEVmdzVW52YTNzMkFma0lJLTJWd2FLNkd1RzFjS2o1TUktMlZDZWNTQkxJV182dzA0U001dnZ0SExRcFhmZHE2LUE?oc=5",
       "published": "2026-11-11",
@@ -52601,6 +52885,19 @@
       "summary": "Ffern reaches for the moon &nbsp;&nbsp; Shots",
       "tags": [],
       "brand_name": "Ffern",
+      "tone": "neutral"
+    },
+    {
+      "title": "Every Man Should Own a Bottle of D.S. & Durga’s Cowboy Grass Aftershave - Yahoo Life UK",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03WkNFUVdzeUhSQXB5enFWOXdNRnVXY2w3R3hUQXhaSEt5azZaQzcyNkRLcWo5OTdaMTdxQWFxY2VRX3RoR0gycE5vMVlXRFNoS2RJNzhNLXMwOWFWekFNNUU2bkxsdkZXdy1QYTdYWkVJZw?oc=5",
+      "published": "2026-10-27",
+      "brand": "ds-durga",
+      "source": "Yahoo Life UK",
+      "region": "global",
+      "scope": "brand",
+      "summary": "Every Man Should Own a Bottle of D.S. & Durga’s Cowboy Grass Aftershave &nbsp;&nbsp; Yahoo Life UK",
+      "tags": [],
+      "brand_name": "D.S. & DURGA",
       "tone": "neutral"
     },
     {
@@ -126555,14 +126852,14 @@
       "tone": "neutral"
     }
   ],
-  "news_generated_at": "2026-12-27T11:43:16+00:00",
+  "news_generated_at": "2026-12-28T14:04:23+00:00",
   "tag_counts": {
-    "corporate": 752,
-    "retail_expansion": 1031,
-    "product_launch": 710,
+    "corporate": 755,
+    "product_launch": 711,
+    "collaboration": 414,
+    "retail_expansion": 1037,
+    "campaign_pr": 427,
     "awards_press": 127,
-    "collaboration": 412,
-    "campaign_pr": 425,
     "experiential": 254,
     "sustainability": 303
   },
@@ -126573,7 +126870,7 @@
     "verified_prices": 0,
     "verified_pct": 0,
     "aed_observed": 2,
-    "news_items": 7859,
+    "news_items": 7879,
     "watchlist": 17
   }
 }
